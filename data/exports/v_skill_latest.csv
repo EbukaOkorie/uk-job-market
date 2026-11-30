@@ -1,30 +1,30 @@
 term,skill_group,live_count,new_count,rank_live,rank_new
-redshift,warehouse,,1,1,28
-azure,cloud,14438,236,2,3
-python,languages,12834,328,3,1
-sql,languages,8959,256,4,2
-aws,cloud,8751,203,5,4
-microsoft excel,bi,4695,144,6,6
-machine learning,analytics,4666,109,7,7
-power bi,bi,4135,160,8,5
-java,languages,4090,89,9,9
-kubernetes,cloud,3990,75,10,11
-gcp,cloud,3207,80,11,10
-data engineering,analytics,3115,92,12,8
-terraform,cloud,3025,68,13,13
-docker,cloud,2955,44,14,18
-javascript,languages,2936,60,15,14
-typescript,languages,2822,71,16,12
-c#,languages,2211,51,17,15
-databricks,warehouse,1618,37,18,20
-etl,analytics,1527,42,19,19
-snowflake,warehouse,1368,50,20,16
-tableau,bi,1360,49,21,17
-postgresql,warehouse,991,18,22,23
-looker,bi,827,26,23,22
-airflow,analytics,723,13,24,24
-dbt,warehouse,711,27,25,21
-bigquery,warehouse,527,7,26,26
-scala,languages,411,10,27,25
-qlik,bi,142,1,28,28
-spss,analytics,76,3,29,27
+azure,cloud,13961,299,1,2
+python,languages,11758,279,2,3
+aws,cloud,8169,176,3,4
+sql,languages,8127,311,4,1
+machine learning,analytics,4484,116,5,8
+microsoft excel,bi,4475,134,6,7
+power bi,bi,3935,165,7,5
+java,languages,3770,78,8,11
+kubernetes,cloud,3691,82,9,10
+data engineering,analytics,3009,62,10,14
+gcp,cloud,2993,60,11,15
+terraform,cloud,2861,49,12,16
+docker,cloud,2784,74,13,13
+javascript,languages,2613,77,14,12
+typescript,languages,2537,87,15,9
+c#,languages,2145,137,16,6
+databricks,warehouse,1522,33,17,18
+etl,analytics,1449,34,18,17
+snowflake,warehouse,1242,27,19,20
+tableau,bi,1201,32,20,19
+postgresql,warehouse,994,18,21,21
+looker,bi,772,14,22,23
+airflow,analytics,666,12,23,24
+dbt,warehouse,651,15,24,22
+bigquery,warehouse,485,8,25,25
+scala,languages,365,5,26,27
+redshift,warehouse,242,6,27,26
+qlik,bi,141,3,28,28
+spss,analytics,71,1,29,29
