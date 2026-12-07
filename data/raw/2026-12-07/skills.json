@@ -1,0 +1,157 @@
+{
+  "collected_at": "2026-12-07T18:19:46.728696+00:00",
+  "api_calls": 70,
+  "source": "Adzuna API",
+  "skills": [
+    {
+      "term": "python",
+      "live_count": 12191,
+      "new_count": 308
+    },
+    {
+      "term": "sql",
+      "live_count": 8261,
+      "new_count": 273
+    },
+    {
+      "term": "java",
+      "live_count": 4005,
+      "new_count": 109
+    },
+    {
+      "term": "javascript",
+      "live_count": 2715,
+      "new_count": 56
+    },
+    {
+      "term": "typescript",
+      "live_count": 2588,
+      "new_count": 57
+    },
+    {
+      "term": "scala",
+      "live_count": 376,
+      "new_count": 18
+    },
+    {
+      "term": "c#",
+      "live_count": 2175,
+      "new_count": 66
+    },
+    {
+      "term": "power bi",
+      "live_count": 3950,
+      "new_count": 158
+    },
+    {
+      "term": "tableau",
+      "live_count": 1207,
+      "new_count": 28
+    },
+    {
+      "term": "looker",
+      "live_count": 778,
+      "new_count": 24
+    },
+    {
+      "term": "qlik",
+      "live_count": 133,
+      "new_count": 3
+    },
+    {
+      "term": "microsoft excel",
+      "live_count": 4516,
+      "new_count": 158
+    },
+    {
+      "term": "snowflake",
+      "live_count": 1252,
+      "new_count": 33
+    },
+    {
+      "term": "databricks",
+      "live_count": 1552,
+      "new_count": 45
+    },
+    {
+      "term": "bigquery",
+      "live_count": 485,
+      "new_count": 10
+    },
+    {
+      "term": "redshift",
+      "live_count": 222,
+      "new_count": 2
+    },
+    {
+      "term": "postgresql",
+      "live_count": 975,
+      "new_count": 27
+    },
+    {
+      "term": "dbt",
+      "live_count": 670,
+      "new_count": 26
+    },
+    {
+      "term": "azure",
+      "live_count": 8869,
+      "new_count": 277
+    },
+    {
+      "term": "aws",
+      "live_count": 8383,
+      "new_count": 197
+    },
+    {
+      "term": "gcp",
+      "live_count": 3062,
+      "new_count": 87
+    },
+    {
+      "term": "kubernetes",
+      "live_count": 3755,
+      "new_count": 94
+    },
+    {
+      "term": "docker",
+      "live_count": 2798,
+      "new_count": 70
+    },
+    {
+      "term": "terraform",
+      "live_count": 2895,
+      "new_count": 66
+    },
+    {
+      "term": "machine learning",
+      "live_count": 4570,
+      "new_count": 118
+    },
+    {
+      "term": "data engineering",
+      "live_count": 3051,
+      "new_count": 82
+    },
+    {
+      "term": "etl",
+      "live_count": 1451,
+      "new_count": 29
+    },
+    {
+      "term": "airflow",
+      "live_count": 708,
+      "new_count": 11
+    },
+    {
+      "term": "apache spark",
+      "live_count": 174,
+      "new_count": 1
+    },
+    {
+      "term": "spss",
+      "live_count": 66,
+      "new_count": 2
+    }
+  ]
+}
