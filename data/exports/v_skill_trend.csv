@@ -3943,32 +3943,32 @@ collected_on,term,skill_group,live_count,new_count,live_change,new_share_pct
 2026-12-15,airflow,analytics,632,10,-22,0.52
 2026-12-15,terraform,cloud,2571,48,-19,2.51
 2026-12-15,bigquery,warehouse,454,5,-5,0.26
-2026-12-16,typescript,languages,2280,48,-43,2.67
-2026-12-16,kubernetes,cloud,3370,60,-10,3.34
-2026-12-16,machine learning,analytics,4088,56,-73,3.12
-2026-12-16,javascript,languages,2448,56,-21,3.12
-2026-12-16,looker,bi,668,4,-5,0.22
-2026-12-16,tableau,bi,1070,28,9,1.56
-2026-12-16,redshift,warehouse,176,3,-6,0.17
-2026-12-16,qlik,bi,110,2,-2,0.11
-2026-12-16,java,languages,3497,74,-12,4.12
-2026-12-16,microsoft excel,bi,3931,163,2,9.07
-2026-12-16,dbt,warehouse,556,14,-9,0.78
-2026-12-16,docker,cloud,2396,52,-29,2.89
-2026-12-16,python,languages,11064,212,-74,11.80
-2026-12-16,power bi,bi,3397,107,-33,5.95
-2026-12-16,azure,cloud,8512,204,-56,11.35
-2026-12-16,sql,languages,7384,193,-61,10.74
-2026-12-16,etl,analytics,1227,24,-26,1.34
-2026-12-16,airflow,analytics,630,17,-2,0.95
-2026-12-16,terraform,cloud,2554,65,-17,3.62
-2026-12-16,aws,cloud,7344,155,-31,8.63
-2026-12-16,spss,analytics,59,2,-1,0.11
-2026-12-16,data engineering,analytics,2657,67,-24,3.73
-2026-12-16,snowflake,warehouse,1114,24,-14,1.34
-2026-12-16,c#,languages,2037,61,-13,3.39
-2026-12-16,scala,languages,311,2,-2,0.11
-2026-12-16,bigquery,warehouse,444,9,-10,0.50
-2026-12-16,gcp,cloud,2656,47,-31,2.62
-2026-12-16,postgresql,warehouse,840,19,-4,1.06
-2026-12-16,databricks,warehouse,1370,29,-31,1.61
+2026-12-16,typescript,languages,2263,100,-60,2.84
+2026-12-16,kubernetes,cloud,3349,122,-31,3.47
+2026-12-16,machine learning,analytics,4041,119,-120,3.38
+2026-12-16,javascript,languages,2443,106,-26,3.01
+2026-12-16,looker,bi,650,11,-23,0.31
+2026-12-16,tableau,bi,1067,53,6,1.51
+2026-12-16,redshift,warehouse,172,4,-10,0.11
+2026-12-16,qlik,bi,108,3,-4,0.09
+2026-12-16,java,languages,3459,131,-50,3.72
+2026-12-16,microsoft excel,bi,3894,300,-35,8.53
+2026-12-16,dbt,warehouse,540,26,-25,0.74
+2026-12-16,docker,cloud,2372,95,-53,2.70
+2026-12-16,python,languages,10928,420,-210,11.94
+2026-12-16,power bi,bi,3407,224,-23,6.37
+2026-12-16,azure,cloud,8517,389,-51,11.06
+2026-12-16,sql,languages,7356,384,-89,10.92
+2026-12-16,etl,analytics,1219,53,-34,1.51
+2026-12-16,airflow,analytics,641,46,9,1.31
+2026-12-16,terraform,cloud,2524,120,-47,3.41
+2026-12-16,aws,cloud,7281,283,-94,8.04
+2026-12-16,spss,analytics,58,2,-2,0.06
+2026-12-16,data engineering,analytics,2659,134,-22,3.81
+2026-12-16,snowflake,warehouse,1092,50,-36,1.42
+2026-12-16,c#,languages,2027,112,-23,3.18
+2026-12-16,scala,languages,307,8,-6,0.23
+2026-12-16,bigquery,warehouse,457,24,3,0.68
+2026-12-16,gcp,cloud,2638,110,-49,3.13
+2026-12-16,postgresql,warehouse,835,30,-9,0.85
+2026-12-16,databricks,warehouse,1357,59,-44,1.68
